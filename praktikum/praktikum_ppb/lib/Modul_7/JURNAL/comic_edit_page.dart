@@ -91,7 +91,7 @@ class _ComicEditPageState extends State<ComicEditPage> {
             ),
 
             DropdownButtonFormField<String>(
-              value: selectedCategory,
+              initialValue: selectedCategory,
               decoration: const InputDecoration(
                 labelText: 'Kategori',
               ),

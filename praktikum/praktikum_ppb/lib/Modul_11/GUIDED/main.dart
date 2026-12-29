@@ -1,4 +1,4 @@
-Scaffold(
+void Scaffold(
       appBar: AppBar(title: const Text("Google AI Chatbot")),
       body: SafeArea(
         child: Column(
